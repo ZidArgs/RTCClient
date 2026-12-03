@@ -14,14 +14,14 @@
   },
   "type": "module",
   "dependencies": {
-    "@emcjs/core": "https://github.com/ZidArgs/emcJS-Core.git/#1.6.1"
+    "@emcjs/core": "https://github.com/ZidArgs/emcJS-Core.git/#1.7.0"
   },
   "devDependencies": {
     "@babel/core": "^7.28.6",
     "@babel/eslint-parser": "^7.28.6",
     "@babel/plugin-syntax-top-level-await": "^7.14.5",
     "@stylistic/eslint-plugin": "^5.7.0",
-    "@zidargs/buildtools": "https://github.com/ZidArgs/BuildTools.git/#1.2.1",
+    "@zidargs/buildtools": "https://github.com/ZidArgs/BuildTools.git/#1.2.3",
     "eslint": "^9.39.2",
     "gulp": "^4.0.2",
     "gulp-changed": "^5.0.4"
